@@ -87,7 +87,7 @@ Both workflows are in [`workflows/`](workflows) with **the classifier prompt rem
 
 The classifier prompt and the setup guide are not published. To see the system running on a call, or to get it set up for your inbox, categories and team:
 
-→ **[Fill in a short brief](https://tally.so/r/J1lLxK?utm_source=github&utm_medium=repo&utm_campaign=portfolio&utm_content=ticket-triage-sla)** · [Full case study with video](https://super-kettle-5ea.notion.site/41d396519ffa810eb48fdbd7b1bc7910) · [procesto.eu](https://procesto.eu)
+→ **[Fill in a short brief](https://tally.so/r/e5aaG0?utm_source=github&utm_medium=repo&utm_campaign=portfolio&utm_content=ticket-triage-sla)** · [Full case study with video](https://super-kettle-5ea.notion.site/41f396519ffa8150a095e5f90a48b6a5) · [procesto.eu](https://procesto.eu)
 
 ---
 
